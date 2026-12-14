@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#234;&#178;&#189;&#234;&#179;&#160; &#235;&#178;&#161;&#237;&#132;&#176;">
+<g id="warning">
+<path id="Path / warning / 01" d="M11.22 5.85C11.74 4.95 12.26 4.95 12.78 5.85L19.575 17.5875C20.025 18.3625 19.8 18.75 18.9 18.75H5.1C4.2 18.75 3.975 18.3625 4.425 17.5875L11.22 5.85Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#A32128"/>
+<path id="Path / warning / 02" d="M12 9.75V13.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#A32128"/>
+</g>
+<circle id="&#235;&#138;&#144;&#235;&#130;&#140;&#237;&#145;&#156; &#236;&#160;&#144;" cx="12" cy="16.5" r="0.75" fill="#A32128"/>
+</g>
+</svg>

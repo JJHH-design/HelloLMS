@@ -1,0 +1,7 @@
+SB Aggro Light / Bold
+Copyright: SANDBOX NETWORK Inc. (주식회사 샌드박스네트워크)
+Used unchanged for the helloLMS brand typography specified in the Figma design.
+Webfont distribution: https://noonnu.cc/font_page/738
+Files: https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SBAggroL.woff
+       https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SBAggroB.woff
+Embedding and brand use are permitted by the distribution page's license information.
